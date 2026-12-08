@@ -1,0 +1,210 @@
+[
+    {
+        "id": "CUST-1001",
+        "name": "Muhammad Tariq",
+        "phone": "0300-1234567",
+        "cnic": "35201-1234567-1",
+        "productName": "Haier Inverter Refrigerator (14 cu.ft)",
+        "totalPrice": 145000,
+        "advancePayment": 35000,
+        "totalInstallments": 11,
+        "expectedPerInstallment": 10000,
+        "createdAt": "2026-08-15",
+        "guarantorName": "Akram Sheikh (Brother)",
+        "guarantorPhone": "0321-7654321",
+        "address": "Street # 4, Bilal Gunj, Lahore",
+        "notes": "Agreed payment date is the 15th of each calendar month.",
+        "installments": [
+            {
+                "id": "PAY-1001-1",
+                "installmentNo": 1,
+                "amount": 10000,
+                "date": "2026-09-15",
+                "dayOfWeek": "Tuesday",
+                "receiptNo": "REC-8841",
+                "paymentMethod": "Cash",
+                "note": "First installment paid on time",
+                "remainingAfter": 100000
+            },
+            {
+                "id": "PAY-1001-2",
+                "installmentNo": 2,
+                "amount": 10000,
+                "date": "2026-10-15",
+                "dayOfWeek": "Thursday",
+                "receiptNo": "REC-9012",
+                "paymentMethod": "Cash",
+                "note": "Second installment received",
+                "remainingAfter": 90000
+            },
+            {
+                "id": "PAY-1001-3",
+                "installmentNo": 3,
+                "amount": 10000,
+                "date": "2026-11-15",
+                "dayOfWeek": "Sunday",
+                "receiptNo": "REC-9245",
+                "paymentMethod": "EasyPaisa",
+                "note": "Digital transfer via EasyPaisa",
+                "remainingAfter": 80000
+            }
+        ]
+    },
+    {
+        "id": "CUST-1002",
+        "name": "Usman Ali Khan",
+        "phone": "0312-9876543",
+        "cnic": "35202-9876543-3",
+        "productName": "Honda CD 70cc (Red 2026)",
+        "totalPrice": 160000,
+        "advancePayment": 60000,
+        "totalInstallments": 10,
+        "expectedPerInstallment": 10000,
+        "createdAt": "2026-05-10",
+        "guarantorName": "Zubair Khan (Uncle)",
+        "guarantorPhone": "0333-1122334",
+        "address": "Apartment 302, Gulberg III, Lahore",
+        "notes": "Registration document released upon 50% clearance.",
+        "installments": [
+            {
+                "id": "PAY-1002-1",
+                "installmentNo": 1,
+                "amount": 10000,
+                "date": "2026-06-10",
+                "dayOfWeek": "Wednesday",
+                "receiptNo": "REC-8001",
+                "paymentMethod": "Cash",
+                "note": "Installment #1",
+                "remainingAfter": 90000
+            },
+            {
+                "id": "PAY-1002-2",
+                "installmentNo": 2,
+                "amount": 10000,
+                "date": "2026-07-10",
+                "dayOfWeek": "Friday",
+                "receiptNo": "REC-8205",
+                "paymentMethod": "Bank Transfer",
+                "note": "Online HBL Transfer",
+                "remainingAfter": 80000
+            },
+            {
+                "id": "PAY-1002-3",
+                "installmentNo": 3,
+                "amount": 10000,
+                "date": "2026-08-10",
+                "dayOfWeek": "Monday",
+                "receiptNo": "REC-8419",
+                "paymentMethod": "Cash",
+                "note": "Installment #3",
+                "remainingAfter": 70000
+            },
+            {
+                "id": "PAY-1002-4",
+                "installmentNo": 4,
+                "amount": 10000,
+                "date": "2026-09-10",
+                "dayOfWeek": "Thursday",
+                "receiptNo": "REC-8730",
+                "paymentMethod": "Cash",
+                "note": "Installment #4",
+                "remainingAfter": 60000
+            },
+            {
+                "id": "PAY-1002-5",
+                "installmentNo": 5,
+                "amount": 10000,
+                "date": "2026-10-10",
+                "dayOfWeek": "Saturday",
+                "receiptNo": "REC-8980",
+                "paymentMethod": "Cash",
+                "note": "Half amount cleared",
+                "remainingAfter": 50000
+            },
+            {
+                "id": "PAY-1002-6",
+                "installmentNo": 6,
+                "amount": 10000,
+                "date": "2026-11-10",
+                "dayOfWeek": "Tuesday",
+                "receiptNo": "REC-9150",
+                "paymentMethod": "Cash",
+                "note": "Installment #6",
+                "remainingAfter": 40000
+            }
+        ]
+    },
+    {
+        "id": "CUST-1003",
+        "name": "Hamza Farooq",
+        "phone": "0345-4567890",
+        "cnic": "35101-5544332-1",
+        "productName": "iPhone 15 Pro Max (256GB Titanium)",
+        "totalPrice": 280000,
+        "advancePayment": 80000,
+        "totalInstallments": 5,
+        "expectedPerInstallment": 40000,
+        "createdAt": "2026-06-01",
+        "guarantorName": "Farooq Ahmed",
+        "guarantorPhone": "0301-4455667",
+        "address": "DHA Phase 5, Sector C, Lahore",
+        "notes": "All 5 scheduled installments completed and paid in full.",
+        "installments": [
+            {
+                "id": "PAY-1003-1",
+                "installmentNo": 1,
+                "amount": 40000,
+                "date": "2026-07-01",
+                "dayOfWeek": "Wednesday",
+                "receiptNo": "REC-8110",
+                "paymentMethod": "Bank Transfer",
+                "note": "Meezan Bank Deposit",
+                "remainingAfter": 160000
+            },
+            {
+                "id": "PAY-1003-2",
+                "installmentNo": 2,
+                "amount": 40000,
+                "date": "2026-08-01",
+                "dayOfWeek": "Saturday",
+                "receiptNo": "REC-8340",
+                "paymentMethod": "Bank Transfer",
+                "note": "Meezan Bank Deposit",
+                "remainingAfter": 120000
+            },
+            {
+                "id": "PAY-1003-3",
+                "installmentNo": 3,
+                "amount": 40000,
+                "date": "2026-09-01",
+                "dayOfWeek": "Tuesday",
+                "receiptNo": "REC-8600",
+                "paymentMethod": "Bank Transfer",
+                "note": "Meezan Bank Deposit",
+                "remainingAfter": 80000
+            },
+            {
+                "id": "PAY-1003-4",
+                "installmentNo": 4,
+                "amount": 40000,
+                "date": "2026-10-01",
+                "dayOfWeek": "Thursday",
+                "receiptNo": "REC-8890",
+                "paymentMethod": "Bank Transfer",
+                "note": "Meezan Bank Deposit",
+                "remainingAfter": 40000
+            },
+            {
+                "id": "PAY-1003-5",
+                "installmentNo": 5,
+                "amount": 40000,
+                "date": "2026-11-01",
+                "dayOfWeek": "Sunday",
+                "receiptNo": "REC-9100",
+                "paymentMethod": "Bank Transfer",
+                "note": "Final Installment - Account Fully Cleared",
+                "remainingAfter": 0
+            }
+        ]
+    }
+]
